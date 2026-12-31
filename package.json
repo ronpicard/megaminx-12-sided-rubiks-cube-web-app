@@ -1,10 +1,24 @@
 {
+  "name": "megaminx",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "homepage": "https://ronpicard.github.io/megaminx-12-sided-rubiks-cube-web-app/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/*.test.js",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
   "dependencies": {
-    "@react-three/drei": "^10.7.7",
-    "@react-three/fiber": "^9.5.0",
-    "three": "^0.183.2"
+    "react": "^19.2.9",
+    "react-dom": "^19.2.9",
+    "three": "^0.188.0"
   },
   "devDependencies": {
-    "gh-pages": "^6.3.0"
+    "@vitejs/plugin-react": "^6.4.0",
+    "gh-pages": "^6.3.0",
+    "vite": "^8.4.6"
   }
 }
